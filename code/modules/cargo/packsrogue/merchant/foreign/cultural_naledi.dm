@@ -127,7 +127,6 @@
 	contains = list(
 		/obj/item/clothing/ring/gold,
 		/obj/item/clothing/ring/gold,
-		/obj/item/clothing/wrists/roguetown/bracers/gold,
 	)
 	ship_qty_min = 1
 	ship_qty_max = 2

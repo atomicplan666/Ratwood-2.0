@@ -42,7 +42,7 @@
 /datum/supply_pack/rogue/grenzelhoft/kampfmesser
 	name = "Kampfmesser"
 	cost = 70
-	contains = list(/obj/item/rogueweapon/huntingknife/combat/messer)
+	contains = list(/obj/item/rogueweapon/huntingknife/combat)
 	ship_qty_min = 2
 	ship_qty_max = 4
 
